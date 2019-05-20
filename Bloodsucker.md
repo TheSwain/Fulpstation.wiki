@@ -35,10 +35,12 @@ _**So it turns out you're a filthy, bloodsucking vampire aboard a doomed space s
 
 ## RANKING UP
   Bloodsuckers gradually increase in strength every night that they rise from their torpid sleep. Back on Earth, this process would take centuries before an immortal could achieve the horrific power of legend. However, in space, their closeness to Sol has been found to rapidly enhance their abilities a thousandfold. The risks far outweigh the reward, however, which leaves only the most desperate vampires willing to accede to hiding among spacefaring mortals.
+
   Every time "day" passes into "night"—that is, when a Solar Flare ends—all surviving Bloodsuckers aboard the station gain the opportunity to Rank Up. If they spent the "day" in a coffin, the option is immediate. Otherwise, they will have to find and rest in a coffin at a later time to spend the points they've accumulated.
 
 ## DAYLIGHT(aka Solar Flares)
   Like the sunrise of Earth, exposure to the aggressive radiation and ultraviolet light of the sun often leads careless Bloodsuckers to their doom, weeding those unfit for immortality from the herd. Only Bloodsuckers are aware of the proximity of the next Solar Flare, as they are uniquely attuned to the dangers of Sol.
+
   Protection from Solar Flares can be found through the following:
 
 * **Coffins**: Full protection.
@@ -46,6 +48,7 @@ _**So it turns out you're a filthy, bloodsucking vampire aboard a doomed space s
 
 ## LAIR
   After claiming a coffin (achieved by sleeping in an unclaimed coffin), the Bloodsucker will have staked their territory in the chosen area. Claimed coffins cannot be moved once claimed, and over time, the Bloodsucker's lair will grow musty and attract vermin. Proper hygiene may be necessary to avoid exposing your lair to passers-by. 
+
   The structures that make up your lair each come with the following benefits:
 
 * **Coffins**: Healing no longer costs blood, and you may heal Burn damage. Protects fully against Solar Flares. Your coffin also locks from the inside when you close yourself inside.
@@ -57,6 +60,9 @@ _**So it turns out you're a filthy, bloodsucking vampire aboard a doomed space s
 
 ## BACKGROUND
   Little known to humankind (and much by the design of vampire elders), civilization has advanced through the eons with virtually no perception of the undead pestilence that lurks forever in its shadow. As it was in the dark days of humanity's origins, so too is it now in the burgeoning dawn of the space age. It is in this new frontier where Bloodsuckers have set their ravenous attention on a long-theorized but never-achieved goal that may finally put an end to their greatest fear, and empower them to control their mortal chattel forever: the Dyson sphere.
+
   Blotting out the sun for all time would be the final gem in the crooked crown the Bloodsuckers wear in their enslavement of humans. In exchange, their subjects would have access to unlimited energy until the star grows cold. This, a symbiotic victory for all factions universe-wide, should be the obvious choice and a unifying path for every sentient being, be they good or evil, living or dead.
+
   But Nanotransen, focused heavily on the research and commercialization of Plasma, stands fully opposed to a functional Dyson sphere. At every turn, the omnipotent megacorporation stymies bureaucracy that leads research in that direction. Naturally, this does not sit well among the Bloodsucker elders, who plot deep within their terrestrial crypts and wring their gnarled hands as they salivate at the thought of the forever-night of a vanished Sol. Thusly do they scheme, and manipulate, and place their pawns in key positions among the countless crew of the many space stations across the solar system.
+
   If only they could neuter Nanotransen, the final, unwitting bastion against an endless night, then the Dyson sphere could be realized, and with it, a neverending darkness to last forever. 
